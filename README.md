@@ -1,2 +1,2 @@
-# hoatal-magment
+# hostal-management
 for students
